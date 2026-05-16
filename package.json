@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "flowbite": "^4.0.2",
+    "flowbite-react": "^0.12.17",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.19"
+  }
+}
